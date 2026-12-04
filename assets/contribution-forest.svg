@@ -4866,45 +4866,84 @@
         </g>
       
         <g
-          class="grass-grow"
+          class="tree-grow"
           style="animation-delay: 1.82s;"
         >
           
       <g>
         
-    <polygon
-      points="717.5,412.40000000000003 720.2,399.6 722,412.40000000000003"
-      fill="#dcefdc"
-      stroke="none"
-      stroke-width="0"
+    <ellipse
+      cx="722.7"
+      cy="411.6"
+      rx="8.6"
+      ry="3.5"
+      fill="#1f2328"
+      opacity="0.07"
     />
   
 
         
-    <polygon
-      points="721.1,412.40000000000003 722.8000000000001,395.6 724.4000000000001,412.40000000000003"
-      fill="#a6dbab"
-      stroke="none"
-      stroke-width="0"
+    <rect
+      x="720.7"
+      y="383.6"
+      width="4"
+      height="27"
+      fill="#7e6043"
     />
   
 
         
+    
     <polygon
-      points="723.1,412.40000000000003 727.3000000000001,398.6 725.7,412.40000000000003"
-      fill="#bde3bf"
+      points="713.7,375.75 722.7,378.90000000000003 722.7,388.90000000000003 713.7,385.75"
+      fill="#2f8949"
       stroke="none"
       stroke-width="0"
     />
   
-
-        
+    
     <polygon
-      points="722.5,412.40000000000003 724.7,401.6 723.8000000000001,412.40000000000003"
-      fill="#82cd8f"
+      points="731.7,375.75 722.7,378.90000000000003 722.7,388.90000000000003 731.7,385.75"
+      fill="#2f8949"
       stroke="none"
       stroke-width="0"
     />
+  
+    
+    <polygon
+      points="722.7,372.6 731.7,375.75 722.7,378.90000000000003 713.7,375.75"
+      fill="#3da55a"
+      stroke="none"
+      stroke-width="0"
+    />
+  
+  
+
+        
+    
+    <polygon
+      points="715.7,368.3 722.7,371 722.7,379 715.7,376.3"
+      fill="#3e9859"
+      stroke="none"
+      stroke-width="0"
+    />
+  
+    
+    <polygon
+      points="729.7,368.3 722.7,371 722.7,379 729.7,376.3"
+      fill="#3e9859"
+      stroke="none"
+      stroke-width="0"
+    />
+  
+    
+    <polygon
+      points="722.7,365.6 729.7,368.3 722.7,371 715.7,368.3"
+      fill="#73c983"
+      stroke="none"
+      stroke-width="0"
+    />
+  
   
       </g>
     
@@ -5046,45 +5085,168 @@
         </g>
       
         <g
-          class="grass-grow"
+          class="tree-grow"
           style="animation-delay: 1.87s;"
+        >
+          
+    <g>
+      
+    <ellipse
+      cx="722.7"
+      cy="424"
+      rx="9.8"
+      ry="4"
+      fill="#1f2328"
+      opacity="0.07"
+    />
+  
+
+      
+    <rect
+      x="720.4000000000001"
+      y="385"
+      width="4.6"
+      height="38"
+      fill="#75593e"
+    />
+  
+
+      
+    
+    <polygon
+      points="711.7,384.6 722.7,388.2 722.7,400.2 711.7,396.6"
+      fill="#12572e"
+      stroke="none"
+      stroke-width="0"
+    />
+  
+    
+    <polygon
+      points="733.7,384.6 722.7,388.2 722.7,400.2 733.7,396.6"
+      fill="#12572e"
+      stroke="none"
+      stroke-width="0"
+    />
+  
+    
+    <polygon
+      points="722.7,381 733.7,384.6 722.7,388.2 711.7,384.6"
+      fill="#176b39"
+      stroke="none"
+      stroke-width="0"
+    />
+  
+  
+
+      
+    
+    <polygon
+      points="713.7,374.15 722.7,377.3 722.7,388.3 713.7,385.15"
+      fill="#176d3c"
+      stroke="none"
+      stroke-width="0"
+    />
+  
+    
+    <polygon
+      points="731.7,374.15 722.7,377.3 722.7,388.3 731.7,385.15"
+      fill="#176d3c"
+      stroke="none"
+      stroke-width="0"
+    />
+  
+    
+    <polygon
+      points="722.7,371 731.7,374.15 722.7,377.3 713.7,374.15"
+      fill="#2f9452"
+      stroke="none"
+      stroke-width="0"
+    />
+  
+  
+
+      
+    
+    <polygon
+      points="716.2,367.25 722.7,369.5 722.7,377.5 716.2,375.25"
+      fill="#288246"
+      stroke="none"
+      stroke-width="0"
+    />
+  
+    
+    <polygon
+      points="729.2,367.25 722.7,369.5 722.7,377.5 729.2,375.25"
+      fill="#288246"
+      stroke="none"
+      stroke-width="0"
+    />
+  
+    
+    <polygon
+      points="722.7,365 729.2,367.25 722.7,369.5 716.2,367.25"
+      fill="#55b96d"
+      stroke="none"
+      stroke-width="0"
+    />
+  
+  
+    </g>
+  
+        </g>
+      
+        <g
+          class="tree-grow"
+          style="animation-delay: 1.88s;"
         >
           
       <g>
         
-    <polygon
-      points="717.5,424.8 720.2,412 722,424.8"
-      fill="#dcefdc"
-      stroke="none"
-      stroke-width="0"
+    <ellipse
+      cx="710.4000000000001"
+      cy="430.2"
+      rx="7.4"
+      ry="3"
+      fill="#1f2328"
+      opacity="0.07"
     />
   
 
         
-    <polygon
-      points="721.1,424.8 722.8000000000001,408 724.4000000000001,424.8"
-      fill="#a6dbab"
-      stroke="none"
-      stroke-width="0"
+    <rect
+      x="708.8000000000001"
+      y="411.2"
+      width="3.2"
+      height="18"
+      fill="#806246"
     />
   
 
         
+    
     <polygon
-      points="723.1,424.8 727.3000000000001,411 725.7,424.8"
-      fill="#bde3bf"
+      points="703.4000000000001,403.9 710.4000000000001,406.59999999999997 710.4000000000001,414.59999999999997 703.4000000000001,411.9"
+      fill="#55ad69"
       stroke="none"
       stroke-width="0"
     />
   
-
-        
+    
     <polygon
-      points="722.5,424.8 724.7,414 723.8000000000001,424.8"
-      fill="#82cd8f"
+      points="717.4000000000001,403.9 710.4000000000001,406.59999999999997 710.4000000000001,414.59999999999997 717.4000000000001,411.9"
+      fill="#55ad69"
       stroke="none"
       stroke-width="0"
     />
+  
+    
+    <polygon
+      points="710.4000000000001,401.2 717.4000000000001,403.9 710.4000000000001,406.59999999999997 703.4000000000001,403.9"
+      fill="#75c883"
+      stroke="none"
+      stroke-width="0"
+    />
+  
   
       </g>
     
@@ -5257,7 +5419,7 @@
     font-size="10.5"
     font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace"
   >
-    total contributions in this view: 157
+    total contributions in this view: 180
   </text>
 
   <text
